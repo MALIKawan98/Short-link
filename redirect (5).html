@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Please Wait... Verifying Your Link</title>
+    
+    <!-- POPUP / SOCIAL BAR SCRIPT (Yeh poore page par kaam karega) -->
+    <script type="text/javascript" src="//www.highperformanceformat.com/e609c6f2dd7e8f622fe449264b68d288/invoke.js"></script>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Poppins:wght@700&display=swap');
+        :root {
+            --primary-color: #e53935; --secondary-color: #ff7043; --background-color: #f1f1f1;
+            --text-color: #333; --card-bg: #ffffff; --disabled-color: #9e9e9e;
+            --glowing-red: 0 0 15px #e53935, 0 0 25px #e53935;
+        }
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Roboto', sans-serif; background-color: var(--background-color); color: var(--text-color); margin: 0; padding: 20px; }
+        .container { max-width: 800px; margin: 0 auto; background-color: var(--card-bg); padding: 30px; border-radius: 10px; box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1); }
+        .header { text-align: center; border-bottom: 2px solid #eee; padding-bottom: 20px; margin-bottom: 30px; }
+        .header h1 { color: var(--primary-color); font-family: 'Poppins', sans-serif; font-size: 2rem; }
+        .start-button-container { text-align: center; margin-bottom: 30px; }
+        .action-button { background: linear-gradient(45deg, var(--primary-color), var(--secondary-color)); color: white; padding: 15px 40px; border: none; border-radius: 50px; cursor: pointer; font-size: 1.2rem; font-weight: 700; text-transform: uppercase; box-shadow: 0 4px 20px rgba(229, 57, 53, 0.5); transition: all 0.3s ease; margin: 10px 0; }
+        .action-button:hover { transform: translateY(-5px); box-shadow: 0 8px 25px rgba(229, 57, 53, 0.7); }
+        .action-button:disabled { background: var(--disabled-color); cursor: not-allowed; box-shadow: none; transform: none; }
+        .step { background-color: #fafafa; border: 2px solid #e0e0e0; border-left: 5px solid var(--primary-color); border-radius: 8px; padding: 25px; margin-bottom: 30px; text-align: center; display: none; }
+        .step.active { display: block; }
+        .step h2 { color: var(--primary-color); margin-top: 0; }
+        .countdown { font-size: 3rem; font-weight: 700; color: var(--primary-color); margin: 15px 0; }
+        .ad-container { margin: 20px auto; padding: 10px; border: 1px dashed #ccc; background: #f9f9f9; max-width: 100%; overflow: hidden; text-align: center; border-radius: 8px; }
+        .ad-container h4 { margin: 0 0 10px 0; color: #777; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 1px; }
+        .video-ad-frame { width: 100%; max-width: 320px; height: 250px; border: none; margin: 10px auto; border-radius: 8px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
+        .dummy-content { line-height: 1.8; text-align: justify; margin-top: 40px; }
+        .dummy-content h3 { color: var(--primary-color); }
+        .final-continue { text-align: center; margin-top: 40px; }
+        /* Naya WhatsApp button initially hidden */
+        #whatsappButton { display: none; }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="header"><h1>🔒 Secure Link Verification</h1><p>👉 Please complete all steps to unlock your destination 🔗.</p></div>
+        <div id="startContainer" class="start-button-container">
+            <button id="startButton" class="action-button" onclick="startProcess()">Start Verification</button>
+            <!-- New WhatsApp button -->
+            <a id="whatsappButton" href="https://whatsapp.com/channel/0029Vb6tP9jLikgDCKNdua1J" target="_blank" class="action-button">Join WhatsApp Channel</a>
+        </div>
+
+        <!-- 3-STEP FLOW WITH LOTS OF NEW ADS -->
+        <div id="step1" class="step">
+            <h2>Step 1/3: Initializing...</h2><div id="countdown1" class="countdown">10</div>
+            <div class="ad-container"><h4>Advertisement</h4>
+                <!-- VIDEO AD -->
+                <iframe class="video-ad-frame" src="https://otieu.com/4/9807042" scrolling="no" frameborder="0"></iframe>
+            </div>
+            <div class="ad-container"><h4>Advertisement</h4>
+                <!-- VIDEO AD -->
+                <iframe class="video-ad-frame" src="https://otieu.com/4/9807042" scrolling="no" frameborder="0"></iframe>
+            </div>
+        </div>
+
+        <div id="step2" class="step">
+            <h2>Step 2/3: Verifying Browser...</h2><div id="countdown2" class="countdown">10</div>
+            <div class="ad-container"><h4>Advertisement</h4>
+                <!-- VIDEO AD -->
+                <iframe class="video-ad-frame" src="https://otieu.com/4/9807042" scrolling="no" frameborder="0"></iframe>
+            </div>
+             <div class="ad-container"><h4>Advertisement</h4>
+                <!-- VIDEO AD -->
+                <iframe class="video-ad-frame" src="https://otieu.com/4/9807042" scrolling="no" frameborder="0"></iframe>
+            </div>
+        </div>
+
+        <div id="step3" class="step">
+            <h2>Step 3/3: Preparing Link...</h2><div id="countdown3" class="countdown">10</div>
+            <div class="ad-container"><h4>Advertisement</h4>
+                <!-- VIDEO AD -->
+                <iframe class="video-ad-frame" src="https://otieu.com/4/9807042" scrolling="no" frameborder="0"></iframe>
+            </div>
+        </div>
+        
+        <div class="dummy-content">
+            <h3>📘 Exclusive Information Unlocked</h3>
+            <p>To access the full content, please ensure all verification steps are completed. This is a security measure to protect the link. Your patience is appreciated. 🚀</p>
+            
+            <div class="ad-container"><h4>Advertisement</h4> <!-- Ad 1 -->
+                <iframe class="video-ad-frame" src="https://otieu.com/4/9807042" scrolling="no" frameborder="0"></iframe>
+            </div>
+
+            <p>Our system is designed for a secure experience. By following the steps, you help us maintain our service integrity. 🔑</p>
+            
+            <div class="ad-container"><h4>Advertisement</h4> <!-- Ad 2 -->
+                <iframe class="video-ad-frame" src="https://otieu.com/4/9807042" scrolling="no" frameborder="0"></iframe>
+            </div>
+            
+             <div class="ad-container"><h4>Advertisement</h4> <!-- Ad 3 -->
+                <iframe class="video-ad-frame" src="https://otieu.com/4/9807524" scrolling="no" frameborder="0"></iframe>
+            </div>
+
+            <p>Once you reach the destination, you will find exclusive content. We have placed multiple checkpoints to ensure a high-quality user experience.</p>
+
+            <div class="ad-container"><h4>Advertisement</h4> <!-- Ad 4 -->
+                 <iframe class="video-ad-frame" src="https://otieu.com/4/9807042" scrolling="no" frameborder="0"></iframe>
+            </div>
+        </div>
+
+        <div id="finalContinue" class="final-continue"><button id="continueButton" class="action-button" disabled>Continue to Link</button></div>
+    </div>
+
+    <script>
+        const startButton = document.getElementById("startButton"),
+              continueButton = document.getElementById("continueButton"),
+              whatsappButton = document.getElementById("whatsappButton"),
+              steps = [
+                {div: document.getElementById("step1"), countdown: document.getElementById("countdown1")},
+                {div: document.getElementById("step2"), countdown: document.getElementById("countdown2")},
+                {div: document.getElementById("step3"), countdown: document.getElementById("countdown3")}
+              ];
+
+        function getOriginalUrl(){
+            const e = new URLSearchParams(window.location.search);
+            return e.get("url");
+        }
+
+        function startTimer(seconds, display, callback){
+            let time = seconds;
+            const interval = setInterval(()=>{
+                display.textContent = time;
+                --time < 0 && (clearInterval(interval), callback && callback());
+            },1000);
+        }
+
+        function startProcess(){
+            startButton.disabled = true;
+            document.getElementById("startContainer").style.display = "block";
+            whatsappButton.style.display = "inline-block"; // Show WhatsApp button
+            runStep(0);
+        }
+
+        function runStep(index){
+            if(index >= steps.length){
+                steps[index-1] && (steps[index-1].div.style.display = "none");
+                continueButton.disabled = false;
+                continueButton.style.boxShadow = "var(--glowing-red)";
+                continueButton.scrollIntoView({behavior:"smooth",block:"center"});
+                return;
+            }
+            index > 0 && steps[index-1] && (steps[index-1].div.style.display = "none");
+            const step = steps[index];
+            step.div.classList.add("active");
+            step.div.scrollIntoView({behavior:"smooth",block:"center"});
+            startTimer(10, step.countdown, ()=>{ runStep(index+1) });
+        }
+
+        continueButton.addEventListener("click", ()=>{
+            const url = getOriginalUrl();
+            url ? window.location.href = url : alert("Destination URL not found!");
+        });
+    </script>
+</body>
+</html>
+<script type='text/javascript' src='//pl27610086.revenuecpmgate.com/b7/8c/bf/b78cbfa2858e978252d2f243c3766cf1.js'></script>
